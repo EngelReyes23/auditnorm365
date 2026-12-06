@@ -1,0 +1,20 @@
+# Changelog
+
+## 0.6.0 — Release Candidate
+
+- Introduces the Trazivio identity, English and Spanish public landing pages and documentation, and direct access to a 190-observation synthetic demo.
+- Adds static app routes, independent browser worker response security, and browser-tested publishing configuration.
+- Defers secondary routes and the Overview chart until needed. Continues to scope evidence and reports within the browser session.
+- Distributes a standalone loopback package with applicable third-party notices.
+
+## 0.5.0 — Investigation Experience
+
+Adds narrower record-context interpretations, relationship and source explanations, exact evidence handoffs, and bilingual technical reports with printable HTML. Preserves the browser worker and session-scoped cache.
+
+## 0.4.0 — Independent Analytical Validation
+
+Introduces a separate synthetic Validation Lab with fixed expected memberships and conservative operation and relationship interpretation.
+
+## 0.3.0 — Responsive Evidence Engine
+
+Moves import, filtering, investigation and exports into a dedicated browser Web Worker and adds the standalone loopback package.
