@@ -1,6 +1,6 @@
 # Quick start
 
-Trazivio helps you investigate Microsoft 365 audit exports in your browser. Begin with the synthetic demo. It loads 190 observations across two synthetic files and needs no tenant or export.
+AuditNorm 365 helps you investigate Microsoft 365 audit exports in your browser. Begin with the synthetic demo. It loads 190 observations across two synthetic files and needs no tenant or export.
 
 1. In Audit Explorer, search `Q3 Budget`. Open a file record and use Chronology to trace its recorded rename and move. Review the organization, recorded identifiers and the source supporting any relationship.
 2. Search `Vendor Contracts` for a folder history. Compare the recycling and restoration events and their recorded outcomes. Review what the imported records cover before drawing a conclusion about the lifecycle.

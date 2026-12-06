@@ -1,3 +1,4 @@
+---
 name: Bug report
 about: Use synthetic inputs to describe unexpected product behavior.
 title: ''
@@ -14,6 +15,6 @@ List the steps and describe the synthetic fixture or in-app demonstration you us
 
 ## Environment
 
-Give the Trazivio version, browser and version, and operating system.
+Give the AuditNorm 365 version, browser and version, and operating system.
 
 For suspected vulnerabilities, follow the security policy and keep sensitive details out of this issue.

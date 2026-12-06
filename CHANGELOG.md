@@ -1,5 +1,10 @@
 # Changelog
 
+## AuditNorm 365 · Public beta rebrand
+
+- The public beta continues at version 0.6.0 under the AuditNorm 365 name, with bilingual author attribution, refreshed media and a new public address.
+- Reports and downloads reflect the new name. Evidence formats, analytical behavior and exact export membership retain their existing contracts.
+
 ## 0.6.0 — Release Candidate
 
 - Introduces the Trazivio identity, English and Spanish public landing pages and documentation, and direct access to a 190-observation synthetic demo.

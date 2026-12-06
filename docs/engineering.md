@@ -1,6 +1,8 @@
 # Engineering case study
 
-Trazivio addresses a practical Microsoft 365 support problem. Audit exports provide records at different levels of detail, often with workload-specific fields, ambiguous relationships and repeated observations. The project helps an investigator follow recorded activity and produce a report whose scope can be traced to the evidence at hand.
+AuditNorm 365 addresses a practical Microsoft 365 support problem. Audit exports provide records at different levels of detail, often with workload-specific fields, ambiguous relationships and repeated observations. The project helps an investigator follow recorded activity and produce a report whose scope can be traced to the evidence at hand.
+
+Engel Reyes, a Microsoft 365 Support Engineer, created and maintains AuditNorm 365. His work on the project focuses on practical troubleshooting, audit normalization, and keeping each investigation traceable to its imported evidence. [LinkedIn profile](https://www.linkedin.com/in/engelreyes23/) · [GitHub profile](https://github.com/EngelReyes23)
 
 ## Evidence and architecture
 
@@ -12,7 +14,7 @@ The workbench has an English and Spanish interface, time-zone settings, five inv
 
 ## Checks and results
 
-The 0.6.0 release candidate passed 276 automated Bun tests, including 26 independent Validation Lab tests. The public beta adds 28 HTTPS gateway regression tests. The lab uses synthetic scenario definitions and explicit expected records and classification answers. Production browser checks in Chromium, Firefox and WebKit exercise exact scope handoffs, XLSX loading in the worker, session recovery and cleanup, and the bilingual report output. GitHub Actions checks the locked installation, typechecking, lint, automated tests, production builds, the dependency audit, and Chromium workflows for both distributions.
+The 0.6.0 release candidate passed 276 automated Bun tests, including 26 independent Validation Lab tests. The public beta added 28 HTTPS gateway tests. The rebrand adds 21 legacy redirect and asset retention tests for a total of 325. The lab uses synthetic scenario definitions and explicit expected records and classification answers. Production browser checks in Chromium, Firefox and WebKit exercise exact scope handoffs, XLSX loading in the worker, session recovery and cleanup, and the bilingual report output. GitHub Actions checks the locked installation, typechecking, lint, automated tests, production builds, the dependency audit, and Chromium workflows for both distributions.
 
 In an earlier evaluation in an authorized test tenant, a local independent inventory reconciled 24,744 observations and 42 distinct RecordTypes with the production worker. The counts describe that corpus. Controlled real-world activity validation with paired activity logs remains pending. Public examples use synthetic evidence.
 

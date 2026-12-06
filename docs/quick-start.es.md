@@ -1,6 +1,6 @@
 # Guía de inicio
 
-Trazivio permite investigar exportaciones de auditoría de Microsoft 365 desde el navegador. Empieza con la demostración, que carga 190 observaciones de dos archivos sintéticos. No necesitas un inquilino ni una exportación propia.
+AuditNorm 365 permite investigar exportaciones de auditoría de Microsoft 365 desde el navegador. Empieza con la demostración, que carga 190 observaciones de dos archivos sintéticos. No necesitas un inquilino ni una exportación propia.
 
 1. En el Explorador de auditoría, busca `Q3 Budget`. Abre un registro del archivo y consulta Cronología para seguir su cambio de nombre y traslado. Revisa la organización, los identificadores registrados y el origen que respalda cada relación.
 2. Busca `Vendor Contracts` para abrir el historial de la carpeta. Compara los eventos de envío a la papelera y restauración, y sus resultados registrados. Revisa el alcance de los registros antes de extraer conclusiones sobre el ciclo de vida.

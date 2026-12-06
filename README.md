@@ -1,18 +1,20 @@
-# Trazivio
+# AuditNorm 365
 
-**Trace events. Understand evidence.**
+**Microsoft 365 Audit Log Explorer**
 
-Trazivio is a local-first audit investigation tool for Microsoft 365 administrators, support engineers, and investigators who work with exported audit records. Explore recorded activity, reconstruct file, folder and identity histories, inspect original evidence, and assemble source-linked technical reports directly in your browser. It is free to use, with an English and Spanish interface and reports, light and dark themes, and no account required.
+**Normalize. Explore. Investigate.**
+
+AuditNorm 365 is a free, independent, local-first web application for normalizing, exploring, and investigating Microsoft 365 audit logs. It transforms complex audit records into structured, contextual evidence while keeping evidence processing within your browser. It supports English and Spanish, with no account required.
 
 | Start here | Details |
 | --- | --- |
-| Visit Trazivio | [English website](https://trazivio.engelreyes23.workers.dev/) · [Sitio en español](https://trazivio.engelreyes23.workers.dev/es/) |
-| Launch the application and synthetic demo | [Open Trazivio](https://trazivio.engelreyes23.workers.dev/app/) · [English demo](https://trazivio.engelreyes23.workers.dev/app/?lang=en&demo=synthetic) · [Demostración en español](https://trazivio.engelreyes23.workers.dev/app/?lang=es&demo=synthetic) |
+| Visit AuditNorm 365 | [English website](https://auditnorm365.engelreyes23.workers.dev/) · [Sitio en español](https://auditnorm365.engelreyes23.workers.dev/es/) |
+| Launch the application and synthetic demo | [Open AuditNorm 365](https://auditnorm365.engelreyes23.workers.dev/app/) · [English demo](https://auditnorm365.engelreyes23.workers.dev/app/?lang=en&demo=synthetic) · [Demostración en español](https://auditnorm365.engelreyes23.workers.dev/app/?lang=es&demo=synthetic) |
 | Quick starts | [English](docs/quick-start.md) · [Español](docs/quick-start.es.md) |
 | Engineering | [Architecture and validation](docs/engineering.md) · [Privacy](docs/privacy.md) |
 | Releases and feedback | [Changelog](CHANGELOG.md) · [Security reporting](SECURITY.md) |
 
-![Trazivio Overview showing 190 synthetic observations](screenshots/01-overview.png)
+![AuditNorm 365 Overview showing 190 synthetic observations](screenshots/01-overview.png)
 
 ## Investigate exported records
 
@@ -25,8 +27,12 @@ Trazivio is a local-first audit investigation tool for Microsoft 365 administrat
 
 React, TypeScript and Vite render the interface. A dedicated browser Web Worker fingerprints the input with SHA-256 and owns the evidence session in memory. Import occurrences, source locations and evidence variants support traceability. Scoped identity and resource keys help keep organizations and competing identifiers separate. The interface requests bounded projections rather than keeping a second copy of the source data.
 
-Public beta validation combines 304 Bun tests, including 26 independent Validation Lab tests, with production Playwright checks in Chromium, Firefox, and WebKit. A prior evaluation in an authorized test tenant covered 24,744 observations and 42 distinct RecordTypes. Controlled real-world activity validation remains pending. See the [case study](docs/engineering.md) for scope, results and limits.
+Public beta validation combines 325 Bun tests, including 26 independent Validation Lab tests, with production Playwright checks in Chromium, Firefox, and WebKit. A prior evaluation in an authorized test tenant covered 24,744 observations and 42 distinct RecordTypes. Controlled real-world activity validation remains pending. See the [case study](docs/engineering.md) for scope, results and limits.
 
 The Cloudflare HTTPS gateway serves static files and receives ordinary website request and connection metadata. Imported evidence stays in the browser, and only interface preferences persist. Use synthetic inputs for feedback and issue examples. Report ordinary bugs and workflow feedback through GitHub Issues. Follow the [security policy](SECURITY.md) for sensitive findings.
 
-Created and maintained by [Engel Reyes](https://github.com/EngelReyes23). Trazivio is independent. Microsoft names describe compatibility. This companion contains documentation and synthetic materials. Application source is maintained separately. [Third-party licenses](THIRD-PARTY-LICENSES.md) accompany the application.
+## Creator
+
+Engel Reyes is the Creator & Maintainer and a Microsoft 365 Support Engineer focused on troubleshooting, audit investigation, and practical technical solutions across the Microsoft 365 ecosystem. [LinkedIn profile](https://www.linkedin.com/in/engelreyes23/) · [GitHub profile](https://github.com/EngelReyes23)
+
+AuditNorm 365 is an independent project. Microsoft product names describe compatibility. Microsoft does not sponsor or endorse this project. This companion contains documentation and synthetic media. Application source is maintained separately. [Third-party licenses](THIRD-PARTY-LICENSES.md) accompany the application.
