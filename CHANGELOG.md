@@ -1,5 +1,10 @@
 # Changelog
 
+## AuditNorm 365 · Chronology and display time zones
+
+- Chronology marks the exact event open in the Inspector.
+- The toolbar and Settings share a bilingual country, city and IANA search, a Latin America and Caribbean section, and quarter-hour fixed UTC offsets from −12:00 through +14:00.
+
 ## AuditNorm 365 · Public beta rebrand
 
 - The public beta continues at version 0.6.0 under the AuditNorm 365 name, with bilingual author attribution, refreshed media and a new public address.

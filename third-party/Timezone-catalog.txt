@@ -1,0 +1,16 @@
+Display time zone catalog
+
+IANA Time Zone Database, release 2026f
+https://www.iana.org/time-zones
+https://data.iana.org/time-zones/releases/tzdata2026f.tar.gz
+The bundled IANA data derives from the public-domain tables and links in
+iso3166.tab, zone.tab, zone1970.tab, backward, and backzone.
+
+Capital and regional city search terms derived from GeoNames Gazetteer,
+2026-12-06 snapshot of countryInfo.txt and cities500.txt.
+Data © GeoNames contributors, https://www.geonames.org/
+Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+Source and attribution: https://download.geonames.org/export/dump/readme.txt
+The application extracts selected search names, matches them to IANA entries,
+and folds accents and case for search. The data is provided as is.
