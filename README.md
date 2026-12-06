@@ -4,13 +4,14 @@
 
 **Normalize. Explore. Investigate.**
 
-AuditNorm 365 is a free, independent, local-first web application for normalizing, exploring, and investigating Microsoft 365 audit logs. It transforms complex audit records into structured, contextual evidence while keeping evidence processing within your browser. It supports English and Spanish, with no account required.
+AuditNorm 365 is a free, independent Microsoft 365 audit log explorer. It normalizes supported Microsoft Purview Audit exports, including SharePoint and OneDrive activity, so you can inspect the original evidence, follow recorded events and create technical reports in English or Spanish. All evidence processing runs in your browser. The app requires no account.
 
 | Start here | Details |
 | --- | --- |
 | Visit AuditNorm 365 | [English website](https://auditnorm365.engelreyes23.workers.dev/) · [Sitio en español](https://auditnorm365.engelreyes23.workers.dev/es/) |
 | Launch the application and synthetic demo | [Open AuditNorm 365](https://auditnorm365.engelreyes23.workers.dev/app/) · [English demo](https://auditnorm365.engelreyes23.workers.dev/app/?lang=en&demo=synthetic) · [Demostración en español](https://auditnorm365.engelreyes23.workers.dev/app/?lang=es&demo=synthetic) |
 | Quick starts | [English](docs/quick-start.md) · [Español](docs/quick-start.es.md) |
+| Web documentation | [English](https://auditnorm365.engelreyes23.workers.dev/docs/) · [Español](https://auditnorm365.engelreyes23.workers.dev/es/docs/) |
 | Engineering | [Architecture and validation](docs/engineering.md) · [Privacy](docs/privacy.md) |
 | Releases and feedback | [Changelog](CHANGELOG.md) · [Security reporting](SECURITY.md) |
 
@@ -18,16 +19,16 @@ AuditNorm 365 is a free, independent, local-first web application for normalizin
 
 ## Investigate exported records
 
-- Import Microsoft Purview Audit CSV with `AuditData`, compatible `Search-UnifiedAuditLog` exports and `AuditData` JSON arrays, or supported Microsoft Entra sign-in and audit and Microsoft Intune audit JSON exports.
+- Import Microsoft Purview Audit CSV with `AuditData`, compatible `Search-UnifiedAuditLog` exports and JSON arrays of Purview `AuditData` records.
 - Filter observations in Audit Explorer and open original evidence in the [Inspector](screenshots/02-original-evidence.png).
-- Trace [entity history](screenshots/03-chronology.png), including recorded rename and move activity. Inspect [sharing and permissions](screenshots/04-sharing.png) and keep unresolved relationships visible.
-- Select exact observation membership for a [technical report](screenshots/05-technical-report.png) or one of six record export formats. The read-only source record and reference support review of the conclusion.
+- Trace [entity history](screenshots/03-chronology.png), including recorded rename, move, deletion and restore activity. Inspect [sharing and permissions](screenshots/04-sharing.png) events and keep unresolved relationships visible. Historical records cannot establish current effective permissions or whether an item can still be restored.
+- Select exact observation membership for a [technical report](screenshots/05-technical-report.png) in English or Spanish, or one of six record export formats. The read-only source record and reference support review of the conclusion.
 
 ## How it works
 
 React, TypeScript and Vite render the interface. A dedicated browser Web Worker fingerprints the input with SHA-256 and owns the evidence session in memory. Import occurrences, source locations and evidence variants support traceability. Scoped identity and resource keys help keep organizations and competing identifiers separate. The interface requests bounded projections rather than keeping a second copy of the source data.
 
-Public beta validation combines 325 Bun tests, including 26 independent Validation Lab tests, with production Playwright checks in Chromium, Firefox, and WebKit. A prior evaluation in an authorized test tenant covered 24,744 observations and 42 distinct RecordTypes. Controlled real-world activity validation remains pending. See the [case study](docs/engineering.md) for scope, results and limits.
+Public beta validation combines 331 Bun tests, including 26 independent Validation Lab tests, with production Playwright checks in Chromium, Firefox, and WebKit. A prior evaluation in an authorized test tenant covered 24,744 observations and 42 distinct RecordTypes. Controlled real-world activity validation remains pending. See the [case study](docs/engineering.md) for scope, results and limits.
 
 The Cloudflare HTTPS gateway serves static files and receives ordinary website request and connection metadata. Imported evidence stays in the browser, and only interface preferences persist. Use synthetic inputs for feedback and issue examples. Report ordinary bugs and workflow feedback through GitHub Issues. Follow the [security policy](SECURITY.md) for sensitive findings.
 
