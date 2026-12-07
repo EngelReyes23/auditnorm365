@@ -2,7 +2,9 @@
 
 AuditNorm 365 addresses a practical Microsoft 365 support problem. Audit exports provide records at different levels of detail, often with workload-specific fields, ambiguous relationships and repeated observations. The project helps an investigator follow recorded activity and produce a report whose scope can be traced to the evidence at hand.
 
-Engel Reyes, a Microsoft 365 Support Engineer, created and maintains AuditNorm 365. His work on the project focuses on practical troubleshooting, audit normalization, and keeping each investigation traceable to its imported evidence. [LinkedIn profile](https://www.linkedin.com/in/engelreyes23/) · [GitHub profile](https://github.com/EngelReyes23)
+**Engel Reyes**\
+Microsoft 365 Technical Support Specialist\
+[LinkedIn](https://www.linkedin.com/in/engelreyes23/) · [GitHub](https://github.com/EngelReyes23)
 
 ## Evidence and architecture
 

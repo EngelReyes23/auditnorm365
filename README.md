@@ -34,6 +34,8 @@ The Cloudflare HTTPS gateway serves static files and receives ordinary website r
 
 ## Creator
 
-Engel Reyes is the Creator & Maintainer and a Microsoft 365 Support Engineer focused on troubleshooting, audit investigation, and practical technical solutions across the Microsoft 365 ecosystem. [LinkedIn profile](https://www.linkedin.com/in/engelreyes23/) · [GitHub profile](https://github.com/EngelReyes23)
+**Engel Reyes**\
+Microsoft 365 Technical Support Specialist\
+[LinkedIn](https://www.linkedin.com/in/engelreyes23/) · [GitHub](https://github.com/EngelReyes23)
 
 AuditNorm 365 is an independent project. Microsoft product names describe compatibility. Microsoft does not sponsor or endorse this project. This companion contains documentation and synthetic media. Application source is maintained separately. [Third-party licenses](THIRD-PARTY-LICENSES.md) accompany the application.
