@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.6.1 — Public Beta
+
+- Chronology shows outcome badges for supported failures, explicit partial results and genuine outcome contradictions. Inspector shows the outcome basis and recorded values when available.
+- Recognize documented file-version recycling and sharing-inheritance restoration in compatible contexts, along with documented Planner and Security and Compliance RBAC result values.
+- Choose oldest-first or newest-first in Observed History. The app remembers your choice and defaults to oldest-first. Ordering preserves history membership, filters, entity selection and the active Inspector highlight across pages. Reports and exports use their established order.
+- File and folder correlation is limited to 20,000 entries. Operation-name whitespace discrepancies continue to require separate review.
+
+
 ## AuditNorm 365 · Chronology and display time zones
 
 - Chronology marks the exact event open in the Inspector.
