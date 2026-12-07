@@ -5,6 +5,9 @@ https://www.iana.org/time-zones
 https://data.iana.org/time-zones/releases/tzdata2026f.tar.gz
 The bundled IANA data derives from the public-domain tables and links in
 iso3166.tab, zone.tab, zone1970.tab, backward, and backzone.
+Primary groupings also derive from IANA 2026f transition data as distributed
+in the Python Software Foundation's tzdata 2026.6 compiled TZif files.
+https://pypi.org/project/tzdata/2026.6/#files
 
 Capital and regional city search terms derived from GeoNames Gazetteer,
 2026-12-06 snapshot of countryInfo.txt and cities500.txt.

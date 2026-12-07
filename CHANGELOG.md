@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.7.0 — Public Beta
+
+- Corrected Entra evidence comparison and repeated participant profiles.
+- Preserved exact resource histories and disclosed correlation limits in Chronology and its exports.
+- Added documented Exchange add-in removal and generic Power Platform API activity.
+- Improved CSV import safeguards, Inspector loading and geographic time zone disclosures.
+
 ## 0.6.1 — Public Beta
 
 - Chronology shows outcome badges for supported failures, explicit partial results and genuine outcome contradictions. Inspector shows the outcome basis and recorded values when available.

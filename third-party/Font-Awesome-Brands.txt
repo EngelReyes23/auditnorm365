@@ -1,0 +1,11 @@
+Font Awesome Free 6.7.2 brand icons
+Copyright 2024 Fonticons, Inc. (https://fontawesome.com)
+License for the SVG icons: Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+
+LinkedIn (linkedin-in): https://github.com/FortAwesome/Font-Awesome/blob/6.7.2/svgs/brands/linkedin-in.svg
+GitHub (github): https://github.com/FortAwesome/Font-Awesome/blob/6.7.2/svgs/brands/github.svg
+Upstream license: https://github.com/FortAwesome/Font-Awesome/blob/6.7.2/LICENSE.txt
+
+The original path data and view boxes are embedded in local SVG elements and rendered in the sidebar text color.
+The brand marks identify the linked services and belong to their respective owners.

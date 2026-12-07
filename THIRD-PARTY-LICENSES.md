@@ -2764,3 +2764,8 @@ Apache License
    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
    See the License for the specific language governing permissions and
    limitations under the License.
+
+
+## Font Awesome Free 6.7.2 brand icons (CC BY 4.0)
+
+[LinkedIn and GitHub icon attribution](./third-party/Font-Awesome-Brands.txt)
