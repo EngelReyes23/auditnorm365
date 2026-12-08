@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.7.2 — Release candidate
+
+- Add optional navigation counts at the HTTPS gateway. Collection is disabled by default.
+- Document what the counter measures and how AuditNorm 365 keeps evidence in the browser.
+
 ## 0.7.1 — Public Beta
 
 - Open original audit records directly in Inspector and resolve entity context when requested.
