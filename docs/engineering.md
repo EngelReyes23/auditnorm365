@@ -16,9 +16,11 @@ The workbench has an English and Spanish interface, time-zone settings, five inv
 
 ## Checks and results
 
-The v0.7.0 complete Bun suite includes 358 tests. Running the independent Validation Lab separately exercises 28 of those same tests. The lab uses synthetic scenario definitions and explicit expected records and classification answers. Production browser checks in Chromium, Firefox and WebKit exercise exact scope handoffs, XLSX loading in the worker, session recovery and cleanup, and the bilingual report output. GitHub Actions checks the locked installation, typechecking, lint, automated tests, production builds, the dependency audit, and Chromium workflows for both distributions.
+The v0.7.1 complete Bun suite includes 361 tests. Running the independent Validation Lab separately exercises 29 of those same tests. The lab uses synthetic scenario definitions and explicit expected records and classification answers. Production browser checks in Chromium, Firefox and WebKit exercise exact scope handoffs, XLSX loading in the worker, session recovery and cleanup, and the bilingual report output. GitHub Actions checks the locked installation, typechecking, lint, automated tests, production builds, the dependency audit, and Chromium workflows for both distributions.
 
 In an earlier evaluation in an authorized test tenant, a local independent inventory reconciled 24,744 observations and 42 distinct RecordTypes with the production worker. The counts describe that corpus. Controlled real-world activity validation with paired activity logs remains pending. Public examples use synthetic evidence.
+
+The v0.7.1 Chromium benchmark on one Windows host completed two runs with 500,000 synthetic observations. The measured import took 24.2 seconds, and cold Inspector opening took 495 ms. The workload, device and browser affect capacity. The initial JavaScript payload was 375.4 kB gzip and the evidence worker was 151.5 kB gzip. The Vite chunk-size advisory remains. Geographic conversion follows browser rules, including the documented Havana discrepancy, and Chronology discloses bounded path correlation.
 
 ## Engineering tradeoffs
 

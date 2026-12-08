@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.7.1 — Public Beta
+
+- Open original audit records directly in Inspector and resolve entity context when requested.
+- Index eligible parent moves within the recorded tenant and disclose correlation limits in Chronology and exports.
+- Interpret documented Get-QuarantineMessage submissions with corroborating evidence.
+- Reduce the initial JavaScript and evidence-worker payloads. Validate 500,000 synthetic observations in Chromium on the tested Windows host.
+
 ## 0.7.0 — Public Beta
 
 - Corrected Entra evidence comparison and repeated participant profiles.
